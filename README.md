@@ -32,8 +32,6 @@
 
 ## 📈 Estadísticas
 
-![Contribuciones](https://ghchart.rshah.org/Franci-343)
-
 <p align="center">
   <a href="https://github.com/Franci-343">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Franci-343&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
